@@ -1,0 +1,367 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  transition: 0.3s ease;
+}
+
+.dark {
+  background: #111827;
+}
+
+.card {
+  width: 100%;
+  max-width: 750px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.dark .card {
+  background: #1f2937;
+  color: white;
+}
+
+/* Navbar */
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.top h1 {
+  color: #2563eb;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.dark .subtitle {
+  color: #d1d5db;
+}
+
+.themeBtn {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Tabs */
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #e5e7eb;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.dark .tabs button {
+  background: #374151;
+  color: white;
+}
+
+.activeTab {
+  background: #2563eb !important;
+  color: white !important;
+}
+
+/* Form */
+
+.inputGroup {
+  margin-bottom: 18px;
+}
+
+.inputGroup label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.inputGroup input,
+.inputGroup select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #d1d5db;
+  border-radius: 10px;
+  outline: none;
+}
+
+.inputGroup input:focus,
+.inputGroup select:focus {
+  border-color: #2563eb;
+}
+
+.dark input,
+.dark select {
+  background: #374151;
+  color: white;
+  border-color: #4b5563;
+}
+
+/* Buttons */
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.buttons button {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.buttons button:first-child {
+  background: #2563eb;
+}
+
+.reset {
+  background: #dc2626 !important;
+}
+
+/* Result */
+
+.result {
+  margin-top: 25px;
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.dark .result {
+  background: #374151;
+}
+
+.result h3 {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(37, 99, 235, 0.08);
+}
+
+.dark .result h3 {
+  background: rgba(96, 165, 250, 0.15);
+}
+
+.result h3 span {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.dark .result h3 span {
+  color: #60a5fa;
+}
+
+.result h2 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  padding: 14px;
+  border-radius: 10px;
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.dark .result h2 {
+  background: rgba(22, 163, 74, 0.2);
+}
+
+.copy {
+  width: 100%;
+  margin-top: 15px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* History */
+
+.history {
+  margin-top: 20px;
+}
+
+.historyHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.historyHeader h2 {
+  color: #2563eb;
+}
+
+.dark .historyHeader h2 {
+  color: #60a5fa;
+}
+
+.clearBtn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.historyCard {
+  background: #f9fafb;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  border-left: 5px solid #2563eb;
+}
+
+.dark .historyCard {
+  background: #374151;
+}
+
+.historyCard p {
+  margin: 5px 0;
+}
+
+.emptyHistory {
+  text-align: center;
+  color: gray;
+}
+
+/* Contact Form */
+
+.contactSection {
+  margin-top: 20px;
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.dark .contactSection {
+  background: #374151;
+}
+
+.contactSection h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2563eb;
+}
+
+.contactGroup {
+  margin-bottom: 15px;
+}
+
+.contactGroup label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.contactGroup input,
+.contactGroup textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #d1d5db;
+  border-radius: 10px;
+  resize: none;
+  outline: none;
+}
+
+.contactBtn {
+  width: 100%;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Footer */
+
+.footer {
+  margin-top: 30px;
+  text-align: center;
+  border-top: 1px solid #d1d5db;
+  padding-top: 20px;
+}
+
+.dark .footer {
+  border-color: #4b5563;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+/* Hover */
+
+.themeBtn:hover,
+.heroBtn:hover,
+.copy:hover,
+.clearBtn:hover,
+.contactBtn:hover,
+.buttons button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  transition: 0.2s;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+
+  .top {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .tabs {
+    flex-direction: column;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+}
